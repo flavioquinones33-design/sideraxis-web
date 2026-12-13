@@ -50,3 +50,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer a{color:#cfd9e6}
 @media (max-width:900px){.hero .wrap,.g3,.g2,.steps{grid-template-columns:1fr}.nav ul{display:none}.hero-art{display:none}.btn-ghost{margin:12px 0 0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+.brand{gap:12px}.brand svg{width:36px;height:36px}
+.hero::after{content:"";position:absolute;inset:20px;border:1px solid rgba(201,169,110,.35);pointer-events:none}
+.pattern{background:var(--azul) url(pattern.svg) right -40px center/220px repeat-y;position:relative}

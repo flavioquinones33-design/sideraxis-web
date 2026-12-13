@@ -27,7 +27,7 @@ const EN = {
   p4:"Follow-up",p4p:"We track progress monthly with your Alignment Index.",
   ai:"We use AI to analyze documents and data. Every finding has a traceable source and is reviewed by a person. AI proposes; people decide. We do not promise guaranteed results.",
   k_h:"Start with a free assessment",k_p:"Tell us your challenge. We reply in Spanish or English.",
-  tagline:"Intelligent alignment.",priv:"Privacy notice",
+  tagline:"Measurable alignment.",priv:"Privacy notice",
   mail:"Email us",wa:"WhatsApp",soon:"Contact details coming soon."
 };
 const ES = {mail:"Escríbenos",wa:"WhatsApp",soon:"Datos de contacto próximamente."};
