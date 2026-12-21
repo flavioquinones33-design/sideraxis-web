@@ -16,7 +16,7 @@ const EN = {
   d5:"Environment",d5p:"Which rules and risks affect you? Open vs. closed gaps.",
   d6:"Projects",d6p:"What's next, who does it, and when? Plan progress.",
   s_eye:"Who we serve",s_h:"Solutions within your reach",
-  t1:"Local SMEs",c1h:"More clients, a better team, no regulatory surprises",c1p:"Marketing, labor compliance and NOM-035, training, and recruitment selection consulting.",
+  t1:"Local SMEs",c1h:"More clients, a better team and regulatory order",c1p:"Marketing, labor compliance and NOM-035, training, and recruitment selection consulting.",
   t2:"Call centers & BPO",c2h:"Turnover under control, psychosocial risks addressed",c2p:"Risk prevention, training programs, and support to choose and keep talent.",
   t3:"Foreign residents · Chapala / Ajijic",c3h:"Clear guidance, in your language",c3p:"We guide you through procedures and rules, and refer you to our partner law firm when you need a legal opinion.",
   legal:"SIDERAXIS guides and refers. Legal opinions are issued by our partner law firm. We do not offer job placement; we provide selection consulting.",
