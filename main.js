@@ -1,5 +1,12 @@
 // TODO antes de publicar: completa tus datos de contacto reales.
 const CONTACT = { email: "", whatsapp: "" }; // whatsapp: solo dígitos, ej. "5213300000000"
+// Cambiar a true solo cuando el despacho apruebe el autodiagnóstico y se quite el aviso de borrador.
+const AUTODIAG_LIVE = false;
+if (AUTODIAG_LIVE) {
+  const c = document.getElementById("x-cta");
+  c.href = "autodiagnostico.html"; c.dataset.i18n = "x_cta2"; c.textContent = "Haz el autodiagnóstico gratis";
+  document.getElementById("x-soon").remove();
+}
 
 const EN = {
   skip:"Skip to content",nav1:"Method",nav2:"Services",nav3:"How we work",nav4:"Contact",
@@ -28,9 +35,23 @@ const EN = {
   ai:"We use AI to analyze documents and data. Every finding has a traceable source and is reviewed by a person. AI proposes; people decide. We do not promise guaranteed results.",
   k_h:"Start with a free assessment",k_p:"Tell us your challenge. We reply in Spanish or English.",
   tagline:"Measurable alignment.",priv:"Privacy notice",
+  nav5:"Treatment centers",nav6:"FAQ",
+  x_eye:"Addiction treatment centers · Jalisco",x_h:"What color is your center?",
+  x_p:"A 26-question self-assessment shows you, traffic-light style, what you comply with, what is missing and what to address first: registration and permits, consent, records, personal data, staff and civil protection.",
+  x_b1:"About 8 minutes",x_b2:"No patient data requested",x_b3:"Your answers are not stored",
+  x_cta:"Ask for information",x_cta2:"Take the free self-assessment",x_soon:"The self-assessment will be available very soon.",
+  x_note:"SIDERAXIS guides and follows up. Legal review and any filings with authorities are handled by our partner law firm.",
+  f_eye:"FAQ",f_h:"What people usually ask us",
+  f1q:"Does the initial assessment cost anything?",f1a:"No. The short version is free. Afterwards we quote a plan based on your organization's size and needs.",
+  f2q:"Does SIDERAXIS give legal advice?",f2a:"No. We guide you and refer you. Legal opinions are issued by our partner law firm, which bills its work separately.",
+  f3q:"Do you need to see my clients', patients' or employees' data?",f3a:"Not for the initial assessment. If we later review documents, we ask only for what is essential and handle it under our privacy notice.",
+  f4q:"How long does it take?",f4a:"The short assessment, a few days. The work plan is designed for 90 days, with monthly follow-up.",
+  f5q:"Do you guarantee I won't be sanctioned?",f5a:"No. No one can guarantee that. We tell you what you comply with, what is missing and what to address first, and we measure progress.",
+  f6q:"Do you place staff?",f6a:"No. We provide selection consulting: we help you define the role, assess candidates and decide; the hiring is yours.",
+  f7q:"Do you work in English?",f7a:"Yes. We work in Spanish and English, including with foreign residents in Chapala and Ajijic.",
   mail:"Email us",wa:"WhatsApp",soon:"Contact details coming soon."
 };
-const ES = {mail:"Escríbenos",wa:"WhatsApp",soon:"Datos de contacto próximamente."};
+const ES = {x_cta2:"Haz el autodiagnóstico gratis",mail:"Escríbenos",wa:"WhatsApp",soon:"Datos de contacto próximamente."};
 const nodes = document.querySelectorAll("[data-i18n]");
 nodes.forEach(n => ES[n.dataset.i18n] = n.textContent);
 
