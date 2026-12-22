@@ -1,5 +1,5 @@
 // ===== DATOS POR COMPLETAR ANTES DE PUBLICAR (ver README) =====
-const CONTACT = { email: "", whatsapp: "" }; // whatsapp: solo dígitos, ej. "5213300000000"
+const CONTACT = { email: "flavio.quinones@sideraxis.lat", whatsapp: "523314481430" }; // whatsapp: solo dígitos, ej. "5213300000000"
 const FIRM = ""; // nombre del despacho jurídico aliado, cuando autorice que se publique
 const PERSON = { name: "", role: "", bio: "", roleEn: "", bioEn: "" }; // quién atiende; se muestra solo si hay nombre
 // ===============================================================

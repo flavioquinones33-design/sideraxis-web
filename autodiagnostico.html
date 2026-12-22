@@ -91,6 +91,7 @@ footer{background:var(--navy);color:#a9b4c4;font-size:14px}
       <ol class="pri" id="pri"><li class="mut">Aparecerá conforme respondas.</li></ol>
       <div class="row">
         <button class="btn" id="copy" type="button">Copiar resultado</button>
+        <a class="btn" id="wa2" href="#" target="_blank" rel="noopener" style="background:#14857A">Enviar a SIDERAXIS por WhatsApp</a>
         <a class="btn" id="wa" href="#" style="background:#1f7a4d">Compartir por WhatsApp</a>
         <button class="ghost" id="reset" type="button">Empezar de nuevo</button>
       </div>
@@ -165,6 +166,7 @@ const draw=()=>{
  $("pri").innerHTML=pend.length?pend.map(q=>`<li>${q.t}${q.a==="x"?" (confirmar)":q.a==="p"?" (terminar)":""}</li>`).join(""):`<li class="mut">${done?"Sin pendientes en lo respondido.":"Aparecerá conforme respondas."}</li>`;
  last=tot===null?"":`Autodiagnóstico SIDERAXIS (centro de tratamiento)\nResultado: ${tot}/100, ${word[col(tot)]}\n`+B.map((b,bi)=>`- ${b[0]}: ${bs[bi][0]?Math.round(bs[bi][1]/bs[bi][0]*100):"sin responder"}`).join("\n")+(pend.length?`\nAtender primero:\n`+pend.map((q,k)=>`${k+1}. ${q.t}`).join("\n"):"");
  $("wa").href="https://wa.me/?text="+encodeURIComponent(last||"Autodiagnóstico SIDERAXIS");
+ $("wa2").href="https://wa.me/523314481430?text="+encodeURIComponent((last?"Hola, este es el resultado de mi autodiagnóstico:\n"+last:"Hola, quiero información sobre el autodiagnóstico."));
  window.claude?.hot?.snapshot?.(()=>({A}));
 };
 $("f").addEventListener("change",e=>{const m=e.target.name.match(/^q(\d+)$/);if(m){A[m[1]]=e.target.value;draw()}});

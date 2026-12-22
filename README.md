@@ -4,8 +4,8 @@ Sitio oficial de SIDERAXIS · Alineación medible · www.sideraxis.lat
 Sitio estático (HTML, CSS y JS sin compilación) publicado con GitHub Pages.
 
 ## Pendiente antes de publicar
-1. **Contacto:** en `main.js`, llena `CONTACT.email` y `CONTACT.whatsapp` (solo dígitos, con 52).
-2. **Aviso de privacidad:** en `privacidad.html`, sustituye `[NOMBRE O RAZÓN SOCIAL]`, `[DOMICILIO]`, `[CORREO]` y `[FECHA]`; que lo revise el despacho y luego quita la franja "Borrador".
+1. **Contacto:** listo (`CONTACT` en `main.js`). Cambia ahí si cambian el correo o el WhatsApp.
+2. **Aviso de privacidad:** en `privacidad.html`, sustituye `[NOMBRE O RAZÓN SOCIAL]`, `[DOMICILIO]` y `[FECHA]`; que lo revise el despacho y luego quita la franja "Borrador".
 3. **Despacho aliado:** cuando autorice publicar su nombre, llénalo en `FIRM` (`main.js`).
 4. **Quién atiende (opcional):** llena `PERSON` en `main.js`; la tarjeta solo aparece si hay nombre.
 5. **Autodiagnóstico:** tras la aprobación del despacho, quita el aviso de borrador en `autodiagnostico.html` y cambia `AUTODIAG_LIVE` a `true`.
