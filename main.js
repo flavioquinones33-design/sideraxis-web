@@ -1,5 +1,8 @@
-// TODO antes de publicar: completa tus datos de contacto reales.
+// ===== DATOS POR COMPLETAR ANTES DE PUBLICAR (ver README) =====
 const CONTACT = { email: "", whatsapp: "" }; // whatsapp: solo dígitos, ej. "5213300000000"
+const FIRM = ""; // nombre del despacho jurídico aliado, cuando autorice que se publique
+const PERSON = { name: "", role: "", bio: "", roleEn: "", bioEn: "" }; // quién atiende; se muestra solo si hay nombre
+// ===============================================================
 // Cambiar a true solo cuando el despacho apruebe el autodiagnóstico y se quite el aviso de borrador.
 const AUTODIAG_LIVE = false;
 if (AUTODIAG_LIVE) {
@@ -49,6 +52,10 @@ const EN = {
   f5q:"Do you guarantee I won't be sanctioned?",f5a:"No. No one can guarantee that. We tell you what you comply with, what is missing and what to address first.",
   f6q:"Do you place staff?",f6a:"No. We provide selection consulting: we help you define the role, assess candidates and decide; the hiring is yours.",
   f7q:"Do you work in English?",f7a:"Yes. We work in Spanish and English, including with foreign residents in Chapala and Ajijic.",
+  nav7:"About",a_eye:"About us",a_h:"A Jalisco consultancy, with a method and partners",
+  a_p1:"SIDERAXIS is a systemic consultancy in Jalisco. We help organizations on a limited budget bring order to people, regulatory compliance and growth with one method and one indicator: the Alignment Index.",
+  a_p2:"For legal matters we work with a partner law firm. We use AI to analyze information, with review by a person. We work in Spanish and English.",
+  a_tag:"Who you will work with",
   mail:"Email us",wa:"WhatsApp",soon:"Contact details coming soon."
 };
 const ES = {x_cta2:"Haz el autodiagnóstico gratis",mail:"Escríbenos",wa:"WhatsApp",soon:"Datos de contacto próximamente."};
@@ -62,6 +69,14 @@ function renderContact(d){
   if (CONTACT.whatsapp) add("https://wa.me/"+CONTACT.whatsapp, d.wa, "btn-ghost");
   if (!box.children.length){const p=document.createElement("p");p.textContent=d.soon;box.appendChild(p);}
 }
+function renderAbout(l){
+  const f=document.getElementById("a-firm");
+  if (FIRM){f.hidden=false;f.textContent=(l==="en"?"Partner law firm: ":"Despacho jurídico aliado: ")+FIRM;}
+  if (PERSON.name){document.getElementById("a-person").hidden=false;
+    document.getElementById("a-name").textContent=PERSON.name;
+    document.getElementById("a-role").textContent=(l==="en"&&PERSON.roleEn)||PERSON.role;
+    document.getElementById("a-bio").textContent=(l==="en"&&PERSON.bioEn)||PERSON.bio;}
+}
 function setLang(l){
   const d = l==="en"?EN:ES;
   nodes.forEach(n => { if (d[n.dataset.i18n]) n.textContent = d[n.dataset.i18n]; });
@@ -70,6 +85,7 @@ function setLang(l){
   b.textContent = l==="en"?"ES":"EN";
   b.setAttribute("aria-label", l==="en"?"Cambiar a español":"Switch to English");
   renderContact(d);
+  renderAbout(l);
   try{localStorage.setItem("lang",l)}catch(e){}
 }
 document.getElementById("lang").onclick = () => setLang(document.documentElement.lang==="en"?"es":"en");
